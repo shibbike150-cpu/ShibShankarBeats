@@ -3,16 +3,16 @@ import { Music, Sliders, Ghost, Instagram, Youtube, Twitter, Play, Pause, Shoppi
 import { useState, useEffect, useRef, type FC, type MouseEvent, useCallback } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import { ScrollArea } from "@/components/ui/scroll-area";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Separator } from "@/components/ui/separator";
-import { BEATS, SERVICES, YOUTUBE_VIDEOS, TESTIMONIALS } from "@/data";
-import { cn } from "@/lib/utils";
+import { Button } from "./components/ui/button";
+import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "./components/ui/card";
+import { Badge } from "./components/ui/badge";
+import { ScrollArea } from "./components/ui/scroll-area";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "./components/ui/tabs";
+import { Input } from "./components/ui/input";
+import { Textarea } from "./components/ui/textarea";
+import { Separator } from "./components/ui/separator";
+import { BEATS, SERVICES, YOUTUBE_VIDEOS, TESTIMONIALS } from "./data";
+import { cn } from "./lib/utils";
 
 // --- Components ---
 
@@ -124,7 +124,7 @@ const Navbar = () => {
 
           {/* CTA */}
           <div className="flex items-center gap-4">
-            <Button size="sm" className="hidden lg:flex rounded-full bg-primary text-state-500 font-black h-11 px-8 text-[10px] tracking-[0.2em] uppercase hover:bg-white transition-all scale-hover hover:text-black active:scale-95 neon-glow-accent">
+            <Button size="sm" className="hidden lg:flex rounded-full bg-primary text-black font-black h-11 px-8 text-[10px] tracking-[0.2em] uppercase hover:bg-white transition-all scale-hover hover:text-black active:scale-95 neon-glow-accent">
               WATCH NOW
             </Button>
             
@@ -173,8 +173,8 @@ const Navbar = () => {
                   {link.name}
                 </motion.a>
               ))}
-              <Button size="lg" >
-                <a href="https://www.youtube.com/@djsibnew" target="_blank" className="mt-8 rounded-full bg-primary text-state-500 font-black px-12 h-16 text-lg tracking-widest hover:text=black neon-glow-accent">
+              <Button size="lg">
+                <a href="https://www.youtube.com/@djsibnew" target="_blank" className="mt-8 rounded-full bg-primary text-black font-black px-12 h-16 text-lg tracking-widest hover:text-black neon-glow-accent">
                 WATCH NOW
                 </a>
               </Button>
@@ -283,7 +283,7 @@ const Hero = () => {
             transition={{ delay: 0.7, duration: 0.8 }}
             className="flex flex-col sm:flex-row items-center gap-8"
           >
-            <Button size="lg" className="w-full sm:w-auto rounded-full h-20 px-16 text-[12px] font-black bg-primary text-state-500 hover:text-black tracking-[0.3em] uppercase hover:bg-white transition-all scale-hover active:scale-95 neon-glow-accent group shadow-[0_20px_50px_rgba(6,182,212,0.3)]">
+            <Button size="lg" className="w-full sm:w-auto rounded-full h-20 px-16 text-[12px] font-black bg-primary text-black hover:text-black tracking-[0.3em] uppercase hover:bg-white transition-all scale-hover active:scale-95 neon-glow-accent group shadow-[0_20px_50px_rgba(6,182,212,0.3)]">
               LISTEN BEATS <Play className="ml-4 w-5 h-5 fill-current group-hover:scale-110 transition-transform" />
             </Button>
             <Button size="lg" variant="outline" className="w-full sm:w-auto rounded-full h-20 px-16 text-[12px] font-black border-white/20 text-white tracking-[0.3em] uppercase hover:bg-white/10 transition-all scale-hover active:scale-95 shadow-xl">
@@ -1123,8 +1123,8 @@ const ContactSection = () => {
                   />
                 </div>
 
-                <div className="flex flex-col sm:flex-col items-center gap-6 pt-4">
-                  <Button className="w-full h-18 rounded-full bg-primary text-state-500 font-black text-[12px] tracking-[0.4em] uppercase hover:bg-white hover:text-black neon-glow-accent transition-all">
+                <div className="flex flex-col sm:flex-row items-center gap-6 pt-4">
+                  <Button className="w-full h-18 rounded-full bg-primary text-black font-black text-[12px] tracking-[0.4em] uppercase hover:bg-white hover:text-black neon-glow-accent transition-all">
                     SEND MESSAGE
                   </Button>
                   <Button variant="outline" className="w-full h-18 rounded-full border-white/20 text-white font-black text-[12px] tracking-[0.4em] uppercase hover:bg-white/5 transition-all">
